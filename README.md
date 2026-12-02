@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I am Mahak Urjane
 
-<!--
-**mahakurjane246/mahakurjane246** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java backend developer based in Indore, India. MCA in AI & ML (2025), Oriental University. Recently completed a 6-month Java Developer traineeship at Softwaves Technologies.
 
-Here are some ideas to get you started:
+## Tech stack
+Java | Spring Boot | Spring Cloud | Microservices | REST APIs | MySQL | Hibernate | Postman | HTML | CSS | JavaScript | C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Vehicle Rental & Booking System](https://github.com/mahakurjane246/Vehicle-Rental-Booking-System) - Java console app with car availability checks and booking management
+- [Online Learning Management System](https://github.com/mahakurjane246/Online-Learning-Management-System) - Spring Boot microservices with Eureka, OpenFeign and API Gateway
+- Bank Management System - JSP/Servlets/MySQL with session management and MySQL CRUD
+
+## Currently
+Open to entry-level Java / backend developer roles in Indore or remote. Reach me at mahakurjane246@gmail.com
